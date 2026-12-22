@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Profile } from '@/types/portfolio'
-import { NAV_LINKS } from '@/constants/site'
+import { HIRE_HREF, NAV_LINKS } from '@/constants/site'
 import NavShell from './NavShell'
 import NavLinks from './NavLinks'
 import ThemeToggle from './ThemeToggle'
@@ -22,7 +22,7 @@ export default function Nav({ profile }: { profile: Profile }) {
         </Link>
         <NavLinks links={NAV_LINKS} className={styles.links} />
         <div className={styles.right}>
-          <Link className={`btn btn-lime sm ${styles.cta}`} href="/#contact">
+          <Link className={`btn btn-lime sm ${styles.cta}`} href={HIRE_HREF}>
             {profile.copy.navCta}
           </Link>
           <ThemeToggle />

@@ -32,6 +32,7 @@
     { "name": "Vue.js", "color": "#3ddc97" },
     { "name": "Django", "color": "#0c8a5c" },
     { "name": "FastAPI", "color": "#14b8a6" },
+    { "name": "Supabase", "color": "#3ecf8e" },
     { "name": "Backdrop CMS", "color": "#ff8f72" },
     { "name": "Docker", "color": "#38bdf8" },
     { "name": "Nginx", "color": "#22c55e" }
@@ -56,8 +57,35 @@
       "text": "Custom Drupal sites and modules, Drupal 8/9 to 10/11 migrations, and Backdrop CMS."
     }
   ],
+  "services": [
+    {
+      "title": "Vibe-coded app to production",
+      "text": "You built a prototype with AI and it mostly works. I turn it into a real MVP or production app: clean up the code, secure logins and data, fix what breaks, then test and deploy it.",
+      "clientSlugs": []
+    },
+    {
+      "title": "Drupal upgrades and builds",
+      "text": "Moving Drupal 8 and 9 sites to Drupal 10 or 11, custom modules, and new sites your editors can run themselves.",
+      "clientSlugs": ["casp", "dear-teacher", "pollution-solution"]
+    },
+    {
+      "title": "Backdrop CMS",
+      "text": "Sites, custom modules and fixes. I maintain BackstopJS Generator and co-maintain Domain Path for Backdrop.",
+      "clientSlugs": ["fmr", "midwest-kidney-network"]
+    },
+    {
+      "title": "Next.js and Payload CMS",
+      "text": "Fast front ends, admin panels and payments, for a new product or one that’s already live.",
+      "clientSlugs": ["govara"]
+    },
+    {
+      "title": "Django web apps",
+      "text": "Back ends and APIs in Django or FastAPI, deployed on your own servers with Docker and Nginx.",
+      "clientSlugs": ["smallslive"]
+    }
+  ],
   "copy": {
-    "navCta": "Say hello",
+    "navCta": "Hire me",
     "heroChip": "Idlewild Digital · Dhaka, Bangladesh",
     "heroLede": "I’m a senior software engineer. For five years I’ve built **Drupal** sites and the **React, Next.js and Vue** front ends that sit on top of them. Lately I’ve been building with **Payload CMS**.",
     "heroPrimary": "See what I’ve built",
@@ -74,6 +102,11 @@
     "clientIntro": "Sites and apps I’ve built for clients at Idlewild Digital and on my own: Drupal and Backdrop builds, Vue and Django apps, and a few early front-end projects.",
     "clientButton": "All client work",
     "clientPageIntro": "Everything I’ve shipped for clients, plus the front-end projects I learned on. Filter by the kind of build.",
+    "hireStatus": "Available for hire",
+    "hireHeading": "Have a project? I’m available.",
+    "hireIntro": "I’m taking on new client work, and I work remotely from Dhaka (UTC+6). Tell me what you’re building or what’s broken, and roughly when you need it.",
+    "hireButton": "Email me about a project",
+    "hireSubject": "Project enquiry",
     "experienceHeading": "Five years at Idlewild Digital",
     "experienceIntro": "Full-time and on-site in Uttara, Dhaka, since July 2021. Three titles so far.",
     "educationHeading": "Before that, university",
@@ -87,7 +120,7 @@
   },
   "seo": {
     "title": "Sudipto Kumar Mitra · Senior Software Engineer",
-    "description": "Senior software engineer in Dhaka. I build Drupal sites, Next.js, React and Vue front ends, Django and FastAPI back ends, and Payload CMS admin panels.",
+    "description": "Senior software engineer available for hire. I take vibe-coded apps to production, upgrade Drupal and Backdrop sites, and build Next.js and Django apps.",
     "projectsDescription": "Client sites and apps by Sudipto Kumar Mitra: Drupal and Backdrop builds, Next.js and Payload CMS platforms, and Vue and Django web apps."
   }
 }
