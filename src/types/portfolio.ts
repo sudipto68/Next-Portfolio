@@ -28,6 +28,12 @@ export interface Layer {
   chips: string[]
 }
 
+export interface Service {
+  title: string
+  text: string
+  clientSlugs: string[]
+}
+
 export interface ProfileLinks {
   linkedin: string
   github: string
@@ -53,6 +59,11 @@ export interface ProfileCopy {
   clientIntro: string
   clientButton: string
   clientPageIntro: string
+  hireStatus: string
+  hireHeading: string
+  hireIntro: string
+  hireButton: string
+  hireSubject: string
   experienceHeading: string
   experienceIntro: string
   educationHeading: string
@@ -93,6 +104,7 @@ export interface Profile {
   code: CodeCard
   tech: TechItem[]
   layers: Layer[]
+  services: Service[]
   copy: ProfileCopy
   seo: Seo
 }

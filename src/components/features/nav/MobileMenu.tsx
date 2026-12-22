@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useState, type MouseEvent } from 'react'
 import Link from 'next/link'
-import type { NavLink } from '@/constants/site'
+import { HIRE_HREF, type NavLink } from '@/constants/site'
 import NavLinks from './NavLinks'
 import styles from './Nav.module.css'
 
@@ -43,7 +43,7 @@ export default function MobileMenu({ links, cta }: MobileMenuProps) {
       </button>
       <div className={styles.panel} id={panelId} data-open={open} onClick={closeOnLink}>
         <NavLinks links={links} className={styles.panelLinks} />
-        <Link className="btn btn-lime" href="/#contact">
+        <Link className="btn btn-lime" href={HIRE_HREF}>
           {cta}
         </Link>
       </div>

@@ -4,6 +4,7 @@ import TechMarquee from '@/components/features/marquee/TechMarquee'
 import StackSection from '@/components/features/stack/StackSection'
 import ProjectsSection from '@/components/features/projects/ProjectsSection'
 import ClientWorkSection from '@/components/features/client-work/ClientWorkSection'
+import HireSection from '@/components/features/hire/HireSection'
 import ExperienceSection from '@/components/features/experience/ExperienceSection'
 import EducationSection from '@/components/features/experience/EducationSection'
 import OpenSourceSection from '@/components/features/opensource/OpenSourceSection'
@@ -19,6 +20,7 @@ export default async function HomePage() {
       <StackSection profile={profile} />
       <ProjectsSection profile={profile} projects={projects} />
       <ClientWorkSection profile={profile} items={clientWork.filter((c) => c.featured)} />
+      <HireSection profile={profile} clientWork={clientWork} />
       <ExperienceSection profile={profile} experience={experience} />
       <EducationSection profile={profile} education={education} />
       <div className="dark">

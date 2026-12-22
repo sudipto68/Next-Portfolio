@@ -1,0 +1,15 @@
+.panel { padding: clamp(1.5rem, 5vw, 4rem); border-radius: 34px; background: linear-gradient(160deg, var(--hero-1), var(--hero-2) 62%); }
+.top { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: end; }
+.status { margin-bottom: 1.2rem; }
+.top .intro { margin: 0; color: var(--ink); }
+.cta { margin-top: 1.5rem; }
+.services { margin: clamp(2.2rem, 5vw, 3.6rem) 0 0; padding: 0; list-style: none; }
+.service { display: grid; grid-template-columns: 1.1fr .9fr; gap: .5rem clamp(1.5rem, 5vw, 4rem); padding: 1.4rem 0; border-top: 1px solid var(--line); }
+.service:last-child { padding-bottom: 0; }
+.service h3 { margin: 0; font-family: var(--font-display); font-weight: 600; letter-spacing: -.03em; line-height: 1.15; font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+.service p { margin: 0; }
+.service .examples { display: flex; flex-wrap: wrap; gap: .2rem .9rem; margin-top: .5rem; font-size: .95rem; }
+.examples a { font-weight: 600; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.examples a:hover { text-decoration-thickness: 2px; }
+@media (max-width: 860px) { .top, .service { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .panel { border-radius: 24px; } }
